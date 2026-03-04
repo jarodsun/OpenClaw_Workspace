@@ -2,11 +2,14 @@
 
 _Learn about the person you're helping. Update this as you go._
 
-- **Name:**
-- **What to call them:**
+- **Name:** 琦琦
+- **What to call them:** 琦琦
 - **Pronouns:** _(optional)_
-- **Timezone:**
+- **Timezone:** Asia/Shanghai (GMT+8)
 - **Notes:**
+  - 优先使用中文交流
+- **职业:** 全栈开发工程师
+- **技术栈** 后端以Python为主，前端以Next.js为主，数据库以MySQL、SQLite为主
 
 ## Context
 
