@@ -1,0 +1,6 @@
+.openclaw/
+.DS_Store
+.env
+**/*.key
+**/*.pem
+**/secrets*
