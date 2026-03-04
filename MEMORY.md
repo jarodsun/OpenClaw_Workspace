@@ -1,4 +1,4 @@
-# Memory Index
+# MEMORY.md - Long-term memory
 
 ## 存储规范
 - 本项目的非结构化记忆存储在 `memory/` 目录下。
@@ -19,3 +19,9 @@
 - **主会话**：先读 `memory/YYYY-MM-DD.md`（今天+昨天）→ 再读 `MEMORY.md`
 - **专用文件**：`memory/projects.md`, `memory/infra.md`, `memory/lessons.md` 优先查阅
 - **目录**：统一使用 `memory/`（无前导斜杠），与 AGENTS.md 保持一致
+
+## Project 目录说明
+
+- `~/.openclaw/project` 设定为所有项目的根目录
+- 每个项目需在该目录下创建独立文件夹
+- 根目录的 `README.md` 应包含项目规范说明
