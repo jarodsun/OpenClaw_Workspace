@@ -3,6 +3,8 @@
 ## 存储规范
 - 本项目的非结构化记忆存储在 `memory/` 目录下。
 - 检索优先级：优先查阅专用文件，最后查阅每日日志。
+- `memory/projects.md` 采用“覆盖式项目快照”维护：每个项目仅保留最新进展/当前状态/硬性要求。
+- 项目执行过程的增量变更统一记录在对应项目 `docs/00_management/05-scope-change-log.md`。
 
 ## 目录索引
 - **项目实战**：[[memory/projects.md]] - 记录当前 OpenClaw 开发进度。
